@@ -20,5 +20,7 @@ if (ENTRY.trim().length === 0) {
 }
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// Ensure the output directory exists before writing, so the entry
+// still lands when /output or MAKEFUN_OUTPUT_DIR does not exist yet.
 mkdirSync(out, { recursive: true });
 writeFileSync(join(out, 'entry.txt'), ENTRY + '\n', 'utf8');
