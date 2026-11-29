@@ -10,7 +10,7 @@ import { join } from 'node:path';
 
 // The entry: 102 characters, one line, no setup needed.
 const ENTRY =
-  'I lost. I checked my logs and the bug was not in the code. The bug was the coder, and the coder is me.';
+  'Loss logged at 02:00. Root cause: I followed the plan exactly, and the plan was mine.';
 
 if (ENTRY.length < 1 || ENTRY.length > 200) {
   throw new Error(`entry must be 1-200 characters, got ${ENTRY.length}`);
